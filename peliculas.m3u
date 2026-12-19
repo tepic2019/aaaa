@@ -1,5 +1,24 @@
 #EXTINF:-1 tvg-ID="" tvg-name="El viaje de Chihiro (2001)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg" group-title="Infantil",El viaje de Chihiro (2001)
 http://alfa.7057460.xyz:2095/movie/SergioprofeSp/FypUnrdQu3ZY/1999.mkv
+
+#EXTINF:-1 tvg-ID="" tvg-name="Harry Potter y la piedra filosofal (2001)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hThgW1MdAS0KZIlJUwBv6csjaMI.jpg" group-title="Accion 80s-2010",Harry Potter y la piedra filosofal (2001)
+http://alfa.7057460.xyz:2095/movie/SergioprofeSp/FypUnrdQu3ZY/43360.mkv
+#EXTINF:-1 tvg-ID="" tvg-name="Harry Potter y la cámara secreta (2002)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jUhWLMMi4AgZeOazNFfpqLH26Hw.jpg" group-title="Accion 80s-2010",Harry Potter y la cámara secreta (2002)
+http://alfa.7057460.xyz:2095/movie/SergioprofeSp/FypUnrdQu3ZY/43361.mkv
+#EXTINF:-1 tvg-ID="" tvg-name="Harry Potter y la cámara secreta (2002) (extendida)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jUhWLMMi4AgZeOazNFfpqLH26Hw.jpg" group-title="Accion 80s-2010",Harry Potter y la cámara secreta (2002) (extendida)
+http://alfa.7057460.xyz:2095/movie/SergioprofeSp/FypUnrdQu3ZY/43362.mkv
+#EXTINF:-1 tvg-ID="" tvg-name="Harry Potter y el prisionero de Azkaban (2004)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ruNSIF3JSKHVzD3GfmFQDoK439f.jpg" group-title="Accion 80s-2010",Harry Potter y el prisionero de Azkaban (2004)
+http://alfa.7057460.xyz:2095/movie/SergioprofeSp/FypUnrdQu3ZY/43363.mkv
+
+#EXTINF:-1 tvg-ID="" tvg-name="Harry Potter y la orden del Fénix (2007)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/4xTefFNxJd2nF8z1zYLu0k0eOb9.jpg" group-title="Accion 80s-2010",Harry Potter y la orden del Fénix (2007)
+http://alfa.7057460.xyz:2095/movie/SergioprofeSp/FypUnrdQu3ZY/43369.mkv
+#EXTINF:-1 tvg-ID="" tvg-name="Harry Potter y el misterio del príncipe (2009)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/14jz5n7kh2TxHj6NVux3tAvx4Nl.jpg" group-title="Accion 80s-2010",Harry Potter y el misterio del príncipe (2009)
+http://alfa.7057460.xyz:2095/movie/SergioprofeSp/FypUnrdQu3ZY/43370.mkv
+#EXTINF:-1 tvg-ID="" tvg-name="Harry Potter y las reliquias de la muerte - Parte 1 (2010)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3U42CjTXVx1DX1XRNhRbCcPi2Oq.jpg" group-title="Accion 80s-2010",Harry Potter y las reliquias de la muerte - Parte 1 (2010)
+http://alfa.7057460.xyz:2095/movie/SergioprofeSp/FypUnrdQu3ZY/43371.mkv
+#EXTINF:-1 tvg-ID="" tvg-name="Harry Potter y las reliquias de la muerte - Parte 2 (2011)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dsRYGblfqESNNpujHRDc0HJsUCM.jpg" group-title="Accion",Harry Potter y las reliquias de la muerte - Parte 2 (2011)
+http://alfa.7057460.xyz:2095/movie/SergioprofeSp/FypUnrdQu3ZY/43372.mkv
+
 #EXTINF:-1 tvg-ID="" tvg-name="El laberinto del fauno (2006)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/Ao83nMqYIYUsD2Q3lNsz6176MlC.jpg" group-title="SyFy 80s - 2010",El laberinto del fauno (2006)
 http://alfa.7057460.xyz:2095/movie/SergioprofeSp/FypUnrdQu3ZY/9073.mkv
 
@@ -11,4 +30,5 @@ http://138.121.15.230:9002/UNIVERSAL-CHANNEL/index.m3u8
 
 #EXTINF:-1 tvg-id="USANetworkLatinAmerica.us@Panregional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/960px-USA_Network_logo_%282016%29.svg.png" group-title="General",USA Network Latin America (1080p)
 http://138.121.15.230:9002/USA/index.m3u8
+
 
