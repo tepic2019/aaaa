@@ -176,6 +176,9 @@ https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:0,Canal 3 Pinamar
 http://intelincloud01.com.ar/hls/cn3/index.m3u8
 
+#EXTINF:0,Super Cable
+http://191.102.39.254:5000/live/5up3r5/playlist.m3u8
+
 #EXTINF:0,NicoyaTV (720p) [Not 24/7]
 https://59ef525c24caa.streamlock.net/nicoyatv/nicoyatv/playlist.m3u8
 
