@@ -68,8 +68,10 @@ https://jmp2.uk/plu-5f230e416b68ff00075b0139.m3u8
 #EXTINF:-1 tvg-id="Misteriossinresolver.us@SD" tvg-logo="https://i.imgur.com/8mnvubb.png" group-title="General",Misterios sin Resolver
 https://jmp2.uk/plu-5f610042272f68000867685b.m3u8
 
-#EXTINF:-1 tvg-id="TlnovelasMexico.mx@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/62/Tlnovelas_logo_2021.png" group-title="Series",Tlnovelas Mexico (1080p)
-http://167.249.23.102:8000/play/a0g8/index.m3u8
+
+#EXTINF:-1 type="stream" tvg-id="IzzI.37232" tvg-name="0417.TLNOVELAS" tvg-logo="https://i.ibb.co/GYF3xyY/ent-13911.jpg" group-title=".Entretenimiento",0417.TLNOVELAS
+http://alfa.7057460.xyz:2095/live/SergioprofeSp/FypUnrdQu3ZY/13911.ts
+
 
 #EXTINF:-1 tvg-id="PlutoTVKDrama.de@ES" tvg-logo="https://images.pluto.tv/channels/6475bfec536e0c0008858e9f/colorLogoPNG.png" group-title="General",Pluto TV K-Drama
 https://jmp2.uk/plu-6475bfec536e0c0008858e9f.m3u8
